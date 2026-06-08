@@ -1,0 +1,54 @@
+# Core Framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+starlette==0.41.3
+
+# Database
+aiomysql==0.2.0
+PyMySQL==1.1.1
+motor==3.6.0
+pymongo==4.10.1
+
+# Authentication & Security
+PyJWT==2.10.1
+bcrypt==4.2.1
+python-jose[cryptography]==3.3.0
+cryptography==44.0.0
+passlib[bcrypt]==1.7.4
+
+# Environment & Config
+python-dotenv==1.0.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# HTTP & Requests
+httpx==0.28.1
+requests==2.32.3
+aiohttp==3.11.10
+
+# File Upload & Processing
+python-multipart==0.0.18
+Pillow==11.0.0
+
+# Email
+email-validator==2.2.0
+
+# Data Processing
+pandas==2.2.3
+numpy==2.2.1
+
+# AWS (optional, if needed)
+boto3==1.35.80
+botocore==1.35.80
+
+# Testing (optional)
+pytest==8.3.4
+
+# Development Tools (optional)
+black==24.10.0
+flake8==7.1.1
+mypy==1.13.0
+
+# Additional utilities
+python-dateutil==2.9.0.post0
+typing-extensions==4.12.2
